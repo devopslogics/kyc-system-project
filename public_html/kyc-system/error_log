@@ -1,0 +1,20 @@
+[02-Oct-2025 09:18:22 UTC] PHP Warning:  require(/home/eraxondemo/public_html/kyc-system/../../../kyc-system/vendor/autoload.php): Failed to open stream: No such file or directory in /home/eraxondemo/public_html/kyc-system/index.php on line 13
+[02-Oct-2025 09:18:22 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '/home/eraxondemo/public_html/kyc-system/../../../kyc-system/vendor/autoload.php' (include_path='.:/opt/cpanel/ea-php82/root/usr/share/pear') in /home/eraxondemo/public_html/kyc-system/index.php:13
+Stack trace:
+#0 {main}
+  thrown in /home/eraxondemo/public_html/kyc-system/index.php on line 13
+[02-Oct-2025 09:18:23 UTC] PHP Warning:  require(/home/eraxondemo/public_html/kyc-system/../../../kyc-system/vendor/autoload.php): Failed to open stream: No such file or directory in /home/eraxondemo/public_html/kyc-system/index.php on line 13
+[02-Oct-2025 09:18:23 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '/home/eraxondemo/public_html/kyc-system/../../../kyc-system/vendor/autoload.php' (include_path='.:/opt/cpanel/ea-php82/root/usr/share/pear') in /home/eraxondemo/public_html/kyc-system/index.php:13
+Stack trace:
+#0 {main}
+  thrown in /home/eraxondemo/public_html/kyc-system/index.php on line 13
+[02-Oct-2025 09:18:24 UTC] PHP Warning:  require(/home/eraxondemo/public_html/kyc-system/../../../kyc-system/vendor/autoload.php): Failed to open stream: No such file or directory in /home/eraxondemo/public_html/kyc-system/index.php on line 13
+[02-Oct-2025 09:18:24 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '/home/eraxondemo/public_html/kyc-system/../../../kyc-system/vendor/autoload.php' (include_path='.:/opt/cpanel/ea-php82/root/usr/share/pear') in /home/eraxondemo/public_html/kyc-system/index.php:13
+Stack trace:
+#0 {main}
+  thrown in /home/eraxondemo/public_html/kyc-system/index.php on line 13
+[02-Oct-2025 09:18:26 UTC] PHP Warning:  require(/home/eraxondemo/public_html/kyc-system/../../../kyc-system/vendor/autoload.php): Failed to open stream: No such file or directory in /home/eraxondemo/public_html/kyc-system/index.php on line 13
+[02-Oct-2025 09:18:26 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '/home/eraxondemo/public_html/kyc-system/../../../kyc-system/vendor/autoload.php' (include_path='.:/opt/cpanel/ea-php82/root/usr/share/pear') in /home/eraxondemo/public_html/kyc-system/index.php:13
+Stack trace:
+#0 {main}
+  thrown in /home/eraxondemo/public_html/kyc-system/index.php on line 13
